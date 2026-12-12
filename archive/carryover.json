@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T10:02:19.366249+00:00",
-  "updated_date": "20261211",
+  "generated_at": "2026-12-12T10:06:25.000598+00:00",
+  "updated_date": "20261212",
   "carryover_days": 9,
   "tag_states": {
     "WMI": {
-      "updated_date": "20261211",
+      "updated_date": "20261212",
       "carryover_days": 9,
       "items": []
     }
